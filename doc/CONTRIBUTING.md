@@ -2,5 +2,5 @@
 
 # Liste des contributeurs :
 - thomas
-- benjamin bg
-- leanne la moches
+- benjamin
+- lait-âne
