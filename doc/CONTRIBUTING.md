@@ -3,4 +3,4 @@
 # Liste des contributeurs :
 - thomas
 - benjamin
-- lait-âne
+- leanne
